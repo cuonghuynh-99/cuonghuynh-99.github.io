@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huỳnh Duy Cường – Chuyên gia tài chính ngân hàng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --do: #ED1C24; --trang: #FFFFFF; --den: #000000; --xam: #F5F6F8; --chu-phu: #616161; --le: clamp(24px, 7vw, 112px); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--den); }
+  body {
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    font-size: clamp(17px, 1.4vw, 21px);
+    line-height: 1.65;
+    color: var(--den);
+    background: var(--trang);
+    overflow-wrap: break-word;
+  }
+  ::selection { background: var(--trang); color: var(--do); }
+  .trang ::selection { background: var(--do); color: var(--trang); }
+
+  section, footer { padding: 72px var(--le); }
+  .do { background: var(--do); color: var(--trang); }
+  .trang { background: var(--trang); color: var(--den); }
+  .xam { background: var(--xam); color: var(--den); }
+  footer.den { background: var(--den); color: var(--trang); }
+  /* Điểm nhấn đỏ trên nền sáng */
+  .trang strong, .trang .so, .trang .truoc, .trang .don-vi,
+  .xam .so, .xam .don-vi { color: var(--do); }
+  .trang .mo-ta, .xam .mo-ta, .xam .gioi-thieu { border-top-color: var(--do); }
+  .noi-bat li { border-top-color: var(--do); }
+  .noi-bat span { color: var(--chu-phu); }
+  .khung { width: 100%; max-width: 1120px; margin: 0 auto; }
+
+  .man {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Đầu trang */
+  h1 {
+    font-size: clamp(3.25rem, 13vw, 10rem);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .vai-tro { margin-top: 24px; font-size: clamp(1.25rem, 3vw, 2rem); font-weight: 600; line-height: 1.4; }
+  .gioi-thieu {
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 4px solid currentColor;
+    max-width: 34ch;
+    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    text-wrap: pretty;
+  }
+
+  /* Con số nổi bật */
+  h2 { font-size: clamp(1.25rem, 2.4vw, 1.75rem); font-weight: 800; line-height: 1.4; }
+  .noi-bat ul { list-style: none; margin-top: 32px; display: grid; }
+  .noi-bat li { padding: 32px 0; border-top: 4px solid var(--do); }
+  .noi-bat strong {
+    display: block;
+    font-size: clamp(4.5rem, 24vw, 11rem);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .noi-bat span { display: block; margin-top: 8px; font-weight: 600; }
+  @media (min-width: 800px) {
+    .noi-bat ul { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .noi-bat strong { font-size: clamp(6rem, 14vw, 11rem); }
+  }
+
+  /* Thành tích: cỡ số tính theo bề rộng khung để không bao giờ tràn */
+  .thanh-tich .khung { container-type: inline-size; }
+  .so {
+    display: block;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.05em;
+    white-space: nowrap;
+    font-variant-numeric: lining-nums;
+  }
+  .don-vi {
+    display: block;
+    font-weight: 800;
+    line-height: 1.3;
+    font-size: clamp(2rem, 7vw, 5rem);
+    margin-top: 16px;
+  }
+  .truoc {
+    display: block;
+    font-weight: 800;
+    line-height: 1.3;
+    font-size: clamp(2rem, 7vw, 5rem);
+    margin-bottom: 16px;
+  }
+  /* vw là dự phòng cho trình duyệt chưa hỗ trợ cqi */
+  .so-36 { font-size: 56vw; font-size: min(60cqi, 56svh); }
+  .so-tien { font-size: 18vw; font-size: min(22cqi, 16rem); }
+  .so-11 { font-size: 56vw; font-size: min(60cqi, 56svh); }
+  .mo-ta {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 4px solid currentColor;
+    max-width: 36ch;
+    font-size: clamp(1.125rem, 2.2vw, 1.625rem);
+    font-weight: 600;
+    text-wrap: pretty;
+  }
+
+  footer p { font-weight: 600; }
+  footer .ten { font-size: 1.5rem; font-weight: 900; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<header>
+  <section class="xam man">
+    <div class="khung">
+      <h1>Huỳnh Duy Cường</h1>
+      <p class="vai-tro">Chuyên gia tài chính ngân hàng</p>
+      <p class="gioi-thieu">Quản lý cao cấp thẩm định khách hàng doanh nghiệp lớn, tập đoàn</p>
+    </div>
+  </section>
+</header>
+
+<main>
+  <section class="trang noi-bat" aria-labelledby="tieu-de-so">
+    <div class="khung">
+      <h2 id="tieu-de-so">Con số nổi bật</h2>
+      <ul>
+        <li><strong>19</strong><span>năm trong ngành</span></li>
+        <li><strong>15</strong><span>năm thẩm định</span></li>
+        <li><strong>11</strong><span>chuyên gia đã đào tạo</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="do man thanh-tich" aria-label="Thành tích: chất lượng thẩm định">
+    <div class="khung">
+      <p><span class="so so-36">36</span> <span class="don-vi">tháng</span></p>
+      <p class="mo-ta">Suốt 15 năm thẩm định, không hồ sơ nào đã thẩm định bị nợ xấu trong 36&nbsp;tháng đầu sau giải ngân.</p>
+    </div>
+  </section>
+
+  <section class="trang man thanh-tich" aria-label="Thành tích: thu xếp vốn">
+    <div class="khung">
+      <p><span class="truoc">trên</span> <span class="so so-tien">100.000</span> <span class="don-vi">tỷ đồng</span></p>
+      <p class="mo-ta">Tham gia thẩm định cấu trúc thu xếp vốn cho các dự án rất lớn, siêu lớn, quy mô trên 100.000&nbsp;tỷ&nbsp;đồng.</p>
+    </div>
+  </section>
+
+  <section class="xam man thanh-tich" aria-label="Thành tích: đào tạo">
+    <div class="khung">
+      <p><span class="so so-11">11</span> <span class="don-vi">chuyên gia</span></p>
+      <p class="mo-ta">Đã đào tạo 11&nbsp;chuyên gia thẩm định doanh nghiệp lớn.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="den">
+  <div class="khung">
+    <p class="ten">Huỳnh Duy Cường</p>
+    <p>Chuyên gia tài chính ngân hàng</p>
+  </div>
+</footer>
+
+</body>
+</html>
